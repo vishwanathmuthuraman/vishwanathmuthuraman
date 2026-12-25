@@ -27,31 +27,44 @@ A supplier changes a price or is placed on hold after an order amendment is appr
 
 [Explore DecisionLatch](https://github.com/vishwanathmuthuraman/decision-change-lab) · [Inspect the proposed architecture](https://github.com/vishwanathmuthuraman/decision-change-lab/blob/main/docs/02-architecture.md)
 
+## Latest result
+
+**An agent's approved write times out, then the facts behind the approval change. What should it do?**
+
+[RetryHarbor](https://github.com/vishwanathmuthuraman/erp-agent) compared seven scripted recovery policies and three language models, each with two prompts, on 288 held-out synthetic scenarios per configuration:
+
+- Rechecking only the facts an approval depends on removed all unsafe and duplicate writes, with fewer unnecessary human re-approvals than rechecking everything. In 12.5% of all tasks it reported failure although the write had landed.
+- A prompt warning about timeouts and approvals *increased* unsafe writes in two smaller models.
+
+[Results](https://github.com/vishwanathmuthuraman/erp-agent/blob/main/results/recovery-study/README.md) · [Protocol and limits](https://github.com/vishwanathmuthuraman/erp-agent/blob/main/docs/11-recovery-study.md) · [Paper draft, not peer reviewed](https://github.com/vishwanathmuthuraman/erp-agent/tree/main/paper)
+
+One synthetic environment; these results do not describe production systems.
+
 ## Research projects
 
-**Current stage:** runnable offline components, synthetic examples and behavioral tests. Each public repo includes installation commands, captured demo output and completed/next tasks. Full workflows, trained models and measured research evaluation remain planned. Badges below report documentation workflow status; each repo also has separate implementation checks.
+**Current stage:** runnable offline components, synthetic examples and behavioral tests. Each public repo includes installation commands, captured demo output and completed/next tasks. RetryHarbor has one completed held-out study; measured evaluation in the other five, trained models and full workflows remain planned. Badges below report each repo's implementation checks: tests, lint, installed-package tests and a branch-coverage floor of 85%.
 
-- **[DecisionLatch](https://github.com/vishwanathmuthuraman/decision-change-lab)** [![Documentation integrity](https://github.com/vishwanathmuthuraman/decision-change-lab/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/vishwanathmuthuraman/decision-change-lab/actions/workflows/docs.yml) — Which approved decisions need another review when the facts behind them change?
+- **[DecisionLatch](https://github.com/vishwanathmuthuraman/decision-change-lab)** [![Implementation checks](https://github.com/vishwanathmuthuraman/decision-change-lab/actions/workflows/implementation.yml/badge.svg?branch=main)](https://github.com/vishwanathmuthuraman/decision-change-lab/actions/workflows/implementation.yml) — Which approved decisions need another review when the facts behind them change?
 
   `Evidence dependencies` · `Revalidation`
 
-- **[RetryHarbor](https://github.com/vishwanathmuthuraman/erp-agent)** [![Documentation integrity](https://github.com/vishwanathmuthuraman/erp-agent/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/vishwanathmuthuraman/erp-agent/actions/workflows/docs.yml) — How should an agent behave when an ERP workflow retries, partially fails or changes underneath it?
+- **[RetryHarbor](https://github.com/vishwanathmuthuraman/erp-agent)** [![Implementation checks](https://github.com/vishwanathmuthuraman/erp-agent/actions/workflows/implementation.yml/badge.svg?branch=main)](https://github.com/vishwanathmuthuraman/erp-agent/actions/workflows/implementation.yml) — How should an agent behave when an ERP workflow retries, partially fails or changes underneath it?
 
   `Failure scenarios` · `Recovery`
 
-- **[ReconcileTrail](https://github.com/vishwanathmuthuraman/finance-exception-investigator)** [![Documentation integrity](https://github.com/vishwanathmuthuraman/finance-exception-investigator/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/vishwanathmuthuraman/finance-exception-investigator/actions/workflows/docs.yml) — Trace financial mismatches to their source records and produce explanations a reviewer can check.
+- **[ReconcileTrail](https://github.com/vishwanathmuthuraman/finance-exception-investigator)** [![Implementation checks](https://github.com/vishwanathmuthuraman/finance-exception-investigator/actions/workflows/implementation.yml/badge.svg?branch=main)](https://github.com/vishwanathmuthuraman/finance-exception-investigator/actions/workflows/implementation.yml) — Trace financial mismatches to their source records and produce explanations a reviewer can check.
 
   `Reconciliation` · `Provenance`
 
-- **[Followlane](https://github.com/vishwanathmuthuraman/agency-delivery-orchestrator)** [![Documentation integrity](https://github.com/vishwanathmuthuraman/agency-delivery-orchestrator/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/vishwanathmuthuraman/agency-delivery-orchestrator/actions/workflows/docs.yml) — Keep scope, approvals and delivery connected as client requirements and campaign inputs change.
+- **[Followlane](https://github.com/vishwanathmuthuraman/agency-delivery-orchestrator)** [![Implementation checks](https://github.com/vishwanathmuthuraman/agency-delivery-orchestrator/actions/workflows/implementation.yml/badge.svg?branch=main)](https://github.com/vishwanathmuthuraman/agency-delivery-orchestrator/actions/workflows/implementation.yml) — Keep scope, approvals and delivery connected as client requirements and campaign inputs change.
 
   `Workflow design` · `Human review`
 
-- **[PayTelltale](https://github.com/vishwanathmuthuraman/Transaction-Fraud-Lab)** [![Documentation integrity](https://github.com/vishwanathmuthuraman/Transaction-Fraud-Lab/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/vishwanathmuthuraman/Transaction-Fraud-Lab/actions/workflows/docs.yml) — Study suspicious-payment ranking when feedback arrives late and reviewers have limited capacity.
+- **[PayTelltale](https://github.com/vishwanathmuthuraman/Transaction-Fraud-Lab)** [![Implementation checks](https://github.com/vishwanathmuthuraman/Transaction-Fraud-Lab/actions/workflows/implementation.yml/badge.svg?branch=main)](https://github.com/vishwanathmuthuraman/Transaction-Fraud-Lab/actions/workflows/implementation.yml) — Study suspicious-payment ranking when feedback arrives late and reviewers have limited capacity.
 
   `Temporal evaluation` · `Review budgets`
 
-- **[EntrySift](https://github.com/vishwanathmuthuraman/Ledger-Integrity-Lab)** [![Documentation integrity](https://github.com/vishwanathmuthuraman/Ledger-Integrity-Lab/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/vishwanathmuthuraman/Ledger-Integrity-Lab/actions/workflows/docs.yml) — Turn unusual accounting patterns into reviewable evidence, with explicit uncertainty and context.
+- **[EntrySift](https://github.com/vishwanathmuthuraman/Ledger-Integrity-Lab)** [![Implementation checks](https://github.com/vishwanathmuthuraman/Ledger-Integrity-Lab/actions/workflows/implementation.yml/badge.svg?branch=main)](https://github.com/vishwanathmuthuraman/Ledger-Integrity-Lab/actions/workflows/implementation.yml) — Turn unusual accounting patterns into reviewable evidence, with explicit uncertainty and context.
 
   `Accounting integrity` · `Anomaly research`
 
@@ -81,4 +94,4 @@ My public work is organized around reproducible experiments, documented assumpti
 
 Interested in reliable AI, data platforms or the practical work of delivering them? [Let's connect.](https://www.linkedin.com/in/vishwanath-annamalai-muthuraman-8640ab11b/)
 
-[![LinkedIn](assets/connect/linkedin.svg)](https://www.linkedin.com/in/vishwanath-annamalai-muthuraman-8640ab11b/) [![Medium](assets/connect/medium.svg)](https://medium.com/@vishwanathmuthuraman19) [![Email](assets/connect/email.svg)](mailto:vishwanathmuthuraman19@gmail.com)
+[![LinkedIn](assets/connect/linkedin.svg)](https://www.linkedin.com/in/vishwanath-annamalai-muthuraman-8640ab11b/) [![Medium](assets/connect/medium.svg)](https://medium.com/@vishwanathmuthuraman19) [![Email](assets/connect/email.svg)](mailto:vishwanathmuthuraman19@gmail.com) [![ORCID](assets/connect/orcid.svg)](https://orcid.org/0009-0001-1155-8929)
