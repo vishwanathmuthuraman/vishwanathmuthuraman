@@ -1,11 +1,14 @@
-![Vishwanath Muthuraman · Data engineering and AI reliability](assets/work/cover.png)
+[![Vishwanath Muthuraman, Lead Data Engineer. Data platforms and AI reliability. Open the interactive portfolio.](assets/work/studio.png)](https://vishwanathmuthuraman.github.io/)
 
-**Vishwanath Muthuraman · Lead Data Engineer**<br>
-[LinkedIn](https://www.linkedin.com/in/vishwanath-annamalai-muthuraman-8640ab11b/) · [ORCID](https://orcid.org/0009-0001-1155-8929) · [Medium](https://medium.com/@vishwanathmuthuraman19) · [Email](mailto:vishwanathmuthuraman19@gmail.com)
+**[Explore my 3D workspace ↗](https://vishwanathmuthuraman.github.io/)** · [LinkedIn](https://www.linkedin.com/in/vishwanath-annamalai-muthuraman-8640ab11b/) · [X](https://x.com/VishwanathMuth3) · [ORCID](https://orcid.org/0009-0001-1155-8929) · [Medium](https://medium.com/@vishwanathmuthuraman19) · [Email](mailto:vishwanathmuthuraman19@gmail.com)
 
-I build data platforms and study how AI agents make decisions when information arrives late or changes. My work spans data pipelines, cloud infrastructure, revenue attribution and technical delivery.
+I’m **Vishwanath Muthuraman**, a lead data engineer. I build data pipelines and cloud infrastructure for problems like revenue attribution. My research asks how an AI agent should respond when a fact changes halfway through a decision.
 
-![Python](assets/work/python.svg) ![SQL](assets/work/sql.svg) ![Spark](assets/work/spark.svg) ![dbt](assets/work/dbt.svg) ![SQLite](assets/work/sqlite.svg)
+| Projects | Open source | Research & writing |
+| --- | --- | --- |
+| [RetryHarbor](https://github.com/vishwanathmuthuraman/erp-agent) · AI retries | [OpenLineage](https://github.com/OpenLineage/OpenLineage/pull/5060) · merged fix | [How a 10-second limit becomes 30](https://www.linkedin.com/feed/update/urn:li:activity:7542547117374910464/) |
+| [DecisionLatch](https://github.com/vishwanathmuthuraman/decision-change-lab) · changes to facts | [DataFusion](https://github.com/apache/datafusion/pull/24402#issuecomment-6143073362) · review | [Compare three models](https://vishwanathmuthuraman.github.io/#research) |
+| [ReconcileTrail](https://github.com/vishwanathmuthuraman/finance-exception-investigator) · settlements | [OpenClaw](https://github.com/openclaw/openclaw/pull/150920#issuecomment-6143663080) · reproduction | [RetryHarbor working paper](https://github.com/vishwanathmuthuraman/erp-agent/tree/main/paper) |
 
 ## Can an AI agent get more answers right and still cause more harm?
 
@@ -27,7 +30,9 @@ The effect varied by model. One model had zero observed harmful actions with eit
 <tr><td align="center" width="24%"><a href="https://github.com/openclaw/openclaw/pull/150920#issuecomment-6143663080"><img src="assets/work/openclaw.svg" width="42" alt=""><br><strong>OpenClaw</strong></a></td><td><strong>Review comment</strong> · <a href="https://github.com/openclaw/openclaw/pull/150920#issuecomment-6143663080">#150920</a><br>Reproduced a case where an agent skips conversation compaction and only one of two callbacks runs.</td></tr>
 </table>
 
-## Research projects
+## Engineering projects
+
+![Python](assets/work/python.svg) ![SQL](assets/work/sql.svg) ![Spark](assets/work/spark.svg) ![dbt](assets/work/dbt.svg) ![SQLite](assets/work/sqlite.svg)
 
 Each project has runnable offline code and synthetic examples. RetryHarbor has a completed evaluation. Evaluation of the other five projects is still planned. The badges link to each project's implementation checks.
 
@@ -42,6 +47,6 @@ Each project has runnable offline code and synthetic examples. RetryHarbor has a
 
 ## Background
 
-I lead engineering projects from requirements through delivery. I’m pursuing a master’s in Management at the University of Illinois Urbana-Champaign, with a minor in Risk Management.
+I lead engineering projects from requirements through delivery. My graduate studies at the University of Illinois Urbana-Champaign focus on Management and Risk Management.
 
-If you’ve seen a retry go wrong or know a case my experiments missed, [I’d like to hear about it](https://www.linkedin.com/in/vishwanath-annamalai-muthuraman-8640ab11b/).
+I write [Engineering Notes](https://www.linkedin.com/company/vishwanath-engineering-notes/) about failure cases you can reproduce. If you’ve seen a retry go wrong or know a case my experiments missed, [I’d like to hear about it](https://www.linkedin.com/in/vishwanath-annamalai-muthuraman-8640ab11b/).
